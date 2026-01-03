@@ -1,0 +1,7 @@
+Box 1	1111	Blaue Eckige Steine
+Box 2	2222	Gelbe Steine
+Box 3	3333	Lückenfüller Beschreibung 3
+Box 4	4444	Lückenfüller Beschreibung 4
+Box 5	5555	Lückenfüller Beschreibung 5
+Box 6	6666	Lückenfüller Beschreibung 6
+Box 7	7777	Lückenfüller Beschreibung 7
